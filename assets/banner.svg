@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d"><title id="t">Strange Rebel Math</title><desc id="d">AI-discovered mathematics, explained to humans.</desc><rect x="1" y="1" width="1198" height="318" rx="14" fill="#16202B" stroke="#16202B" stroke-width="1.5"/>
+<polygon points="906.0,92.0 1010.0,196.0 1088.0,66.0" fill="#0B7A75" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="842.0,238.0 1010.0,196.0 980.0,270.0" fill="#8E3416" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="842.0" y1="238.0" x2="906.0" y2="92.0" stroke="#5F7385" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="906.0" y1="92.0" x2="1010.0" y2="196.0" stroke="#5F7385" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="1010.0" y1="196.0" x2="1088.0" y2="66.0" stroke="#5F7385" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="1088.0" y1="66.0" x2="1142.0" y2="232.0" stroke="#5F7385" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="1142.0" y1="232.0" x2="980.0" y2="270.0" stroke="#5F7385" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="980.0" y1="270.0" x2="842.0" y2="238.0" stroke="#5F7385" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="1010.0" y1="196.0" x2="980.0" y2="270.0" stroke="#5F7385" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="906.0" y1="92.0" x2="1088.0" y2="66.0" stroke="#5F7385" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="1010.0" y1="196.0" x2="1142.0" y2="232.0" stroke="#5F7385" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="842.0" y1="238.0" x2="1010.0" y2="196.0" stroke="#5F7385" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="906.0" y1="92.0" x2="1010.0" y2="196.0" stroke="#5CC9BF" stroke-width="5" stroke-linecap="round"/>
+<line x1="1010.0" y1="196.0" x2="1088.0" y2="66.0" stroke="#5CC9BF" stroke-width="5" stroke-linecap="round"/>
+<line x1="1088.0" y1="66.0" x2="906.0" y2="92.0" stroke="#5CC9BF" stroke-width="5" stroke-linecap="round"/>
+<line x1="842.0" y1="238.0" x2="1010.0" y2="196.0" stroke="#F08A5D" stroke-width="5" stroke-linecap="round"/>
+<line x1="1010.0" y1="196.0" x2="980.0" y2="270.0" stroke="#F08A5D" stroke-width="5" stroke-linecap="round"/>
+<line x1="980.0" y1="270.0" x2="842.0" y2="238.0" stroke="#F08A5D" stroke-width="5" stroke-linecap="round"/>
+<circle cx="842.0" cy="238.0" r="10" fill="#FCF9F2" stroke="none" stroke-width="0"/>
+<circle cx="906.0" cy="92.0" r="10" fill="#FCF9F2" stroke="none" stroke-width="0"/>
+<circle cx="1010.0" cy="196.0" r="10" fill="#FCF9F2" stroke="none" stroke-width="0"/>
+<circle cx="1088.0" cy="66.0" r="10" fill="#FCF9F2" stroke="none" stroke-width="0"/>
+<circle cx="1142.0" cy="232.0" r="10" fill="#FCF9F2" stroke="none" stroke-width="0"/>
+<circle cx="980.0" cy="270.0" r="10" fill="#FCF9F2" stroke="none" stroke-width="0"/>
+<text x="70.0" y="146.0" font-family="Georgia, 'Times New Roman', serif" font-size="66" fill="#FCF9F2" text-anchor="start" font-weight="bold" font-style="normal">Strange Rebel Math</text>
+<text x="72.0" y="204.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="27" fill="#C9D3DB" text-anchor="start" font-weight="normal" font-style="normal">AI-discovered mathematics, explained to humans</text>
+</svg>

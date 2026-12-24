@@ -1,0 +1,96 @@
+name: Reader report
+description: Tell us how far you got, what you understood and where you got stuck.
+title: "[Reader report] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is an experiment to see if AI can be used to teach humans the math it discovered. Your answer is how we find out. It is just as useful if you gave up after one page.
+
+        **Answers are public**, and the author may quote them when summing up the experiment. Please don't include anything private.
+
+  - type: dropdown
+    id: course
+    attributes:
+      label: Which course did you read?
+      options:
+        - "What does it cost to share a bit? (arithmetic tensor geometry)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: background
+    attributes:
+      label: What is your background in mathematics?
+      options:
+        - "School mathematics"
+        - "Bachelor's level, year 1"
+        - "Bachelor's level, year 2 or 3"
+        - "Master's level"
+        - "PhD student or researcher in mathematics"
+        - "PhD student or researcher in another field"
+        - "Something else"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: before
+    attributes:
+      label: Had you met this material before?
+      options:
+        - "No, it was all new to me"
+        - "Some of it"
+        - "Most of it"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: reached
+    attributes:
+      label: Which is the last lesson you finished?
+      options:
+        - "I didn't finish the first lesson"
+        - "Lesson 1"
+        - "Lesson 2"
+        - "Lesson 3"
+        - "Lesson 4"
+        - "Lesson 5"
+        - "Lesson 6"
+        - "Lesson 7"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: exercises
+    attributes:
+      label: How many of the exercises did you try before you opened the solutions?
+      options:
+        - "I didn't try any"
+        - "A few"
+        - "Most of them"
+        - "All of them"
+    validations:
+      required: true
+
+  - type: textarea
+    id: explain
+    attributes:
+      label: Explain the main idea of the last lesson you finished
+      description: Two or three sentences in your own words, without looking back. If you can't, write that. It tells us just as much.
+    validations:
+      required: true
+
+  - type: textarea
+    id: stuck
+    attributes:
+      label: Where did you get stuck?
+      description: Which lesson, and if possible which sentence? What did you think it meant?
+    validations:
+      required: false
+
+  - type: textarea
+    id: clearer
+    attributes:
+      label: What would have made it clearer?
+    validations:
+      required: false

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" width="760" height="640" role="img" aria-labelledby="t d"><title id="t">From tensors to Birch and Swinnerton-Dyer</title><desc id="d">A chart of papers. Strassen and Bryant-Tupper lead to Euclidean tensor geometry, then arithmetic tensor geometry, then the papers used in the proof of the rank conjecture.</desc><rect x="1" y="1" width="758" height="638" rx="14" fill="#FCF9F2" stroke="#E4DCCB" stroke-width="1.5"/>
+<rect x="50.0" y="26.0" width="300.0" height="56.0" rx="9" fill="#F6E9CC" stroke="#9A6410" stroke-width="2"/>
+<text x="200.0" y="49.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">Strassen, 1986–1991</text>
+<text x="200.0" y="69.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5B6673" text-anchor="middle" font-weight="normal" font-style="normal">the asymptotic spectrum of tensors</text>
+<rect x="410.0" y="26.0" width="300.0" height="56.0" rx="9" fill="#F6E9CC" stroke="#9A6410" stroke-width="2"/>
+<text x="560.0" y="49.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">Bryant and Tupper, 2014</text>
+<text x="560.0" y="69.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5B6673" text-anchor="middle" font-weight="normal" font-style="normal">diversities: measuring groups of points</text>
+<rect x="165.0" y="126.0" width="430.0" height="56.0" rx="9" fill="#FFFFFF" stroke="#1D2733" stroke-width="2"/>
+<text x="380.0" y="149.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">Euclidean tensor geometry, 24 Nov 2026</text>
+<text x="380.0" y="169.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5B6673" text-anchor="middle" font-weight="normal" font-style="normal">prices exist, and a wire costs its length</text>
+<rect x="165.0" y="226.0" width="430.0" height="64.0" rx="9" fill="#D9EDEA" stroke="#0B7A75" stroke-width="2"/>
+<text x="380.0" y="253.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">Arithmetic tensor geometry, 11 Dec 2026</text>
+<text x="380.0" y="273.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5B6673" text-anchor="middle" font-weight="normal" font-style="normal">the price survives two kinds of error</text>
+<text x="608.0" y="254.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#0B7A75" text-anchor="start" font-weight="bold" font-style="normal">this course</text>
+<text x="608.0" y="273.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#0B7A75" text-anchor="start" font-weight="bold" font-style="normal">stops here</text>
+<rect x="29.0" y="346.0" width="262.0" height="56.0" rx="9" fill="#FFFFFF" stroke="#1D2733" stroke-width="2"/>
+<text x="160.0" y="369.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">Extended Riemann hypothesis</text>
+<text x="160.0" y="389.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5B6673" text-anchor="middle" font-weight="normal" font-style="normal">11 Dec 2026</text>
+<rect x="333.0" y="346.0" width="214.0" height="56.0" rx="9" fill="#FFFFFF" stroke="#1D2733" stroke-width="2"/>
+<text x="440.0" y="369.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">Adelic comparison</text>
+<text x="440.0" y="389.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5B6673" text-anchor="middle" font-weight="normal" font-style="normal">14 Dec 2026</text>
+<rect x="570.0" y="346.0" width="170.0" height="56.0" rx="9" fill="#FFFFFF" stroke="#1D2733" stroke-width="2"/>
+<text x="655.0" y="369.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">abc, Schanuel, …</text>
+<text x="655.0" y="389.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5B6673" text-anchor="middle" font-weight="normal" font-style="normal">11 Dec 2026</text>
+<rect x="40.0" y="456.0" width="330.0" height="56.0" rx="9" fill="#FFFFFF" stroke="#1D2733" stroke-width="2"/>
+<text x="205.0" y="479.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">Riemann hypothesis for elliptic curves</text>
+<text x="205.0" y="499.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5B6673" text-anchor="middle" font-weight="normal" font-style="normal">and symmetric powers, 19 Dec 2026</text>
+<rect x="395.0" y="456.0" width="330.0" height="56.0" rx="9" fill="#FFFFFF" stroke="#1D2733" stroke-width="2"/>
+<text x="560.0" y="479.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">Finiteness of Tate–Shafarevich groups</text>
+<text x="560.0" y="499.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5B6673" text-anchor="middle" font-weight="normal" font-style="normal">19 Dec 2026</text>
+<rect x="165.0" y="560.0" width="430.0" height="56.0" rx="9" fill="#FBE3D8" stroke="#C8441B" stroke-width="2"/>
+<text x="380.0" y="583.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">Birch and Swinnerton-Dyer, rank part</text>
+<text x="380.0" y="603.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5B6673" text-anchor="middle" font-weight="normal" font-style="normal">19 Dec 2026</text>
+<line x1="200.0" y1="82.0" x2="303.3" y2="122.4" stroke="#5B6673" stroke-width="2" stroke-linecap="round"/>
+<polygon points="310.0,125.0 303.9,118.4 301.0,125.7" fill="#5B6673" stroke="#5B6673" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="560.0" y1="82.0" x2="456.7" y2="122.4" stroke="#5B6673" stroke-width="2" stroke-linecap="round"/>
+<polygon points="450.0,125.0 459.0,125.7 456.1,118.4" fill="#5B6673" stroke="#5B6673" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="380.0" y1="182.0" x2="380.0" y2="217.8" stroke="#5B6673" stroke-width="2" stroke-linecap="round"/>
+<polygon points="380.0,225.0 383.9,216.9 376.1,216.9" fill="#5B6673" stroke="#5B6673" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="290.0" y1="290.0" x2="186.4" y2="341.8" stroke="#5B6673" stroke-width="2" stroke-linecap="round"/>
+<polygon points="180.0,345.0 189.0,344.9 185.5,337.9" fill="#5B6673" stroke="#5B6673" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="400.0" y1="290.0" x2="428.4" y2="338.8" stroke="#5B6673" stroke-width="2" stroke-linecap="round"/>
+<polygon points="432.0,345.0 431.3,336.0 424.5,340.0" fill="#5B6673" stroke="#5B6673" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="520.0" y1="290.0" x2="633.5" y2="342.0" stroke="#5B6673" stroke-width="2" stroke-linecap="round"/>
+<polygon points="640.0,345.0 634.3,338.1 631.0,345.2" fill="#5B6673" stroke="#5B6673" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="165.0" y1="402.0" x2="182.5" y2="448.3" stroke="#5B6673" stroke-width="2" stroke-linecap="round"/>
+<polygon points="185.0,455.0 185.8,446.0 178.5,448.8" fill="#5B6673" stroke="#5B6673" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="400.0" y1="402.0" x2="291.5" y2="452.0" stroke="#5B6673" stroke-width="2" stroke-linecap="round"/>
+<polygon points="285.0,455.0 294.0,455.2 290.7,448.1" fill="#5B6673" stroke="#5B6673" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="480.0" y1="402.0" x2="534.6" y2="450.2" stroke="#5B6673" stroke-width="2" stroke-linecap="round"/>
+<polygon points="540.0,455.0 536.5,446.7 531.3,452.6" fill="#5B6673" stroke="#5B6673" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="225.0" y1="512.0" x2="303.7" y2="555.5" stroke="#5B6673" stroke-width="2" stroke-linecap="round"/>
+<polygon points="310.0,559.0 304.8,551.7 301.0,558.5" fill="#5B6673" stroke="#5B6673" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="540.0" y1="512.0" x2="456.4" y2="555.7" stroke="#5B6673" stroke-width="2" stroke-linecap="round"/>
+<polygon points="450.0,559.0 459.0,558.7 455.4,551.8" fill="#5B6673" stroke="#5B6673" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

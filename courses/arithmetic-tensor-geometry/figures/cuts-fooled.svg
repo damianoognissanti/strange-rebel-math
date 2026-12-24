@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 372" width="760" height="372" role="img" aria-labelledby="t d"><title id="t">Two tensors that every cut confuses</title><desc id="d">Left: one index shared by all three sites. Right: a sum of three tensors, each a single wire. They have the same rank across every cut but different prices.</desc><rect x="1" y="1" width="758" height="370" rx="14" fill="#FCF9F2" stroke="#E4DCCB" stroke-width="1.5"/>
+<text x="190.0" y="42.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">D: one index for all three</text>
+<text x="570.0" y="42.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">U: a sum of three single wires</text>
+<line x1="380.0" y1="26.0" x2="380.0" y2="346.0" stroke="#E4DCCB" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="120.0,196.0 260.0,196.0 190.0,74.8" fill="#FBE3D8" stroke="#C8441B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="120.0" cy="196.0" r="15" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="120.0" y="201.4" font-family="Georgia, 'Times New Roman', serif" font-size="15.75" fill="#FFFFFF" text-anchor="middle" font-weight="normal" font-style="italic">X</text>
+<circle cx="260.0" cy="196.0" r="15" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="260.0" y="201.4" font-family="Georgia, 'Times New Roman', serif" font-size="15.75" fill="#FFFFFF" text-anchor="middle" font-weight="normal" font-style="italic">Y</text>
+<circle cx="190.0" cy="74.8" r="15" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="190.0" y="80.2" font-family="Georgia, 'Times New Roman', serif" font-size="15.75" fill="#FFFFFF" text-anchor="middle" font-weight="normal" font-style="italic">W</text>
+<polygon points="418.0,176.0 492.0,176.0 455.0,111.9" fill="none" stroke="#B9C0C6" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 5"/>
+<line x1="418.0" y1="176.0" x2="492.0" y2="176.0" stroke="#0B7A75" stroke-width="6" stroke-linecap="round"/>
+<circle cx="418.0" cy="176.0" r="7.5" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="492.0" cy="176.0" r="7.5" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="455.0" cy="111.9" r="7.5" fill="#B9C0C6" stroke="none" stroke-width="0"/>
+<text x="512.0" y="156.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" fill="#1D2733" text-anchor="middle" font-weight="normal" font-style="normal">+</text>
+<polygon points="533.0,176.0 607.0,176.0 570.0,111.9" fill="none" stroke="#B9C0C6" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 5"/>
+<line x1="607.0" y1="176.0" x2="570.0" y2="111.9" stroke="#0B7A75" stroke-width="6" stroke-linecap="round"/>
+<circle cx="533.0" cy="176.0" r="7.5" fill="#B9C0C6" stroke="none" stroke-width="0"/>
+<circle cx="607.0" cy="176.0" r="7.5" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="570.0" cy="111.9" r="7.5" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="627.0" y="156.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" fill="#1D2733" text-anchor="middle" font-weight="normal" font-style="normal">+</text>
+<polygon points="648.0,176.0 722.0,176.0 685.0,111.9" fill="none" stroke="#B9C0C6" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 5"/>
+<line x1="685.0" y1="111.9" x2="648.0" y2="176.0" stroke="#0B7A75" stroke-width="6" stroke-linecap="round"/>
+<circle cx="648.0" cy="176.0" r="7.5" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="722.0" cy="176.0" r="7.5" fill="#B9C0C6" stroke="none" stroke-width="0"/>
+<circle cx="685.0" cy="111.9" r="7.5" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="190.0" y="252.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1D2733" text-anchor="middle" font-weight="normal" font-style="normal">rank across every cut:  d</text>
+<text x="570.0" y="252.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1D2733" text-anchor="middle" font-weight="normal" font-style="normal">rank across every cut:  d</text>
+<text x="190.0" y="300.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#5B6673" text-anchor="middle" font-weight="normal" font-style="normal">price for d = 1024</text>
+<text x="570.0" y="300.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#5B6673" text-anchor="middle" font-weight="normal" font-style="normal">price for d = 1024</text>
+<text x="190.0" y="330.0" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#C8441B" text-anchor="middle" font-weight="bold" font-style="normal">15</text>
+<text x="570.0" y="330.0" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#0B7A75" text-anchor="middle" font-weight="bold" font-style="normal">at most 12.4</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" role="img" aria-labelledby="t d"><title id="t">Prices of one shared bit</title><desc id="d">Five arrangements of sites with the price of one shared bit: segment 1, three on a line 1, unit triangle 3/2, triangle with a site in the middle 3/2, unit square 2.</desc><rect x="1" y="1" width="758" height="248" rx="14" fill="#FCF9F2" stroke="#E4DCCB" stroke-width="1.5"/>
+<line x1="34.0" y1="150.0" x2="130.0" y2="150.0" stroke="#0B7A75" stroke-width="5" stroke-linecap="round"/>
+<circle cx="34.0" cy="150.0" r="7.5" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="130.0" cy="150.0" r="7.5" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="82.0" y="200.0" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">1</text>
+<text x="82.0" y="226.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#5B6673" text-anchor="middle" font-weight="normal" font-style="normal">two sites</text>
+<line x1="183.0" y1="150.0" x2="279.0" y2="150.0" stroke="#0B7A75" stroke-width="5" stroke-linecap="round"/>
+<circle cx="183.0" cy="150.0" r="7.5" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="279.0" cy="150.0" r="7.5" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="223.0" cy="150.0" r="7.5" fill="#9A6410" stroke="none" stroke-width="0"/>
+<text x="231.0" y="200.0" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">1</text>
+<text x="231.0" y="226.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#5B6673" text-anchor="middle" font-weight="normal" font-style="normal">a stop on the way</text>
+<polygon points="332.0,150.0 428.0,150.0 380.0,66.9" fill="#D9EDEA" stroke="#0B7A75" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="332.0" cy="150.0" r="7.5" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="428.0" cy="150.0" r="7.5" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="380.0" cy="66.9" r="7.5" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="380.0" y="200.0" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">3/2</text>
+<text x="380.0" y="226.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#5B6673" text-anchor="middle" font-weight="normal" font-style="normal">unit triangle</text>
+<polygon points="481.0,150.0 577.0,150.0 529.0,66.9" fill="#D9EDEA" stroke="#0B7A75" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="481.0" cy="150.0" r="7.5" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="577.0" cy="150.0" r="7.5" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="529.0" cy="66.9" r="7.5" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="529.0" cy="122.3" r="7.5" fill="#9A6410" stroke="none" stroke-width="0"/>
+<text x="529.0" y="200.0" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">3/2</text>
+<text x="529.0" y="226.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#5B6673" text-anchor="middle" font-weight="normal" font-style="normal">a site inside</text>
+<polygon points="630.0,150.0 726.0,150.0 726.0,54.0 630.0,54.0" fill="#D9EDEA" stroke="#0B7A75" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="630.0" cy="150.0" r="7.5" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="726.0" cy="150.0" r="7.5" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="726.0" cy="54.0" r="7.5" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="630.0" cy="54.0" r="7.5" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="678.0" y="200.0" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">2</text>
+<text x="678.0" y="226.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#5B6673" text-anchor="middle" font-weight="normal" font-style="normal">unit square</text>
+</svg>

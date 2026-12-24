@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" width="760" height="370" role="img" aria-labelledby="t d"><title id="t">A random line</title><desc id="d">Left: a line that separates the sites crosses the boundary of their hull exactly twice. Right: the lines in one direction that separate the sites fill a strip as wide as the shadow of the hull.</desc><rect x="1" y="1" width="758" height="368" rx="14" fill="#FCF9F2" stroke="#E4DCCB" stroke-width="1.5"/>
+<text x="30.0" y="38.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1D2733" text-anchor="start" font-weight="bold" font-style="normal">In and out: two crossings</text>
+<text x="400.0" y="38.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1D2733" text-anchor="start" font-weight="bold" font-style="normal">One direction: count by the shadow</text>
+<polygon points="80.0,180.0 150.0,100.0 250.0,120.0 280.0,210.0 170.0,260.0" fill="#D9EDEA" stroke="#0B7A75" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="80.0" cy="180.0" r="7" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="150.0" cy="100.0" r="7" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="250.0" cy="120.0" r="7" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="280.0" cy="210.0" r="7" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="170.0" cy="260.0" r="7" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="125.0" cy="190.0" r="7" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="210.0" cy="200.0" r="7" fill="#1D2733" stroke="none" stroke-width="0"/>
+<line x1="110.0" y1="300.0" x2="230.0" y2="70.0" stroke="#C8441B" stroke-width="3" stroke-linecap="round"/>
+<circle cx="208.3" cy="111.7" r="8" fill="#FFFFFF" stroke="#C8441B" stroke-width="3"/>
+<circle cx="143.3" cy="236.2" r="8" fill="#FFFFFF" stroke="#C8441B" stroke-width="3"/>
+<line x1="40.0" y1="232.0" x2="120.0" y2="300.0" stroke="#B9C0C6" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="180.0" y="336.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#1D2733" text-anchor="middle" font-weight="normal" font-style="normal">Splits the sites: crosses the boundary twice.</text>
+<line x1="375.0" y1="60.0" x2="375.0" y2="340.0" stroke="#E4DCCB" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="481.1" y1="62.0" x2="481.1" y2="268.0" stroke="#C8441B" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 5"/>
+<line x1="503.3" y1="62.0" x2="503.3" y2="268.0" stroke="#C8441B" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 5"/>
+<line x1="525.6" y1="62.0" x2="525.6" y2="268.0" stroke="#C8441B" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 5"/>
+<line x1="547.8" y1="62.0" x2="547.8" y2="268.0" stroke="#C8441B" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 5"/>
+<line x1="570.0" y1="62.0" x2="570.0" y2="268.0" stroke="#C8441B" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 5"/>
+<line x1="592.2" y1="62.0" x2="592.2" y2="268.0" stroke="#C8441B" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 5"/>
+<line x1="614.4" y1="62.0" x2="614.4" y2="268.0" stroke="#C8441B" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 5"/>
+<line x1="636.7" y1="62.0" x2="636.7" y2="268.0" stroke="#C8441B" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 5"/>
+<line x1="658.9" y1="62.0" x2="658.9" y2="268.0" stroke="#C8441B" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 5"/>
+<line x1="434.0" y1="62.0" x2="434.0" y2="268.0" stroke="#B9C0C6" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 5"/>
+<line x1="456.0" y1="62.0" x2="456.0" y2="268.0" stroke="#B9C0C6" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 5"/>
+<line x1="684.0" y1="62.0" x2="684.0" y2="268.0" stroke="#B9C0C6" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 5"/>
+<line x1="706.0" y1="62.0" x2="706.0" y2="268.0" stroke="#B9C0C6" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 5"/>
+<polygon points="470.0,160.0 540.0,80.0 640.0,100.0 670.0,190.0 560.0,240.0" fill="#D9EDEA" stroke="#0B7A75" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="470.0" cy="160.0" r="7" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="540.0" cy="80.0" r="7" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="640.0" cy="100.0" r="7" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="670.0" cy="190.0" r="7" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="560.0" cy="240.0" r="7" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="515.0" cy="170.0" r="7" fill="#1D2733" stroke="none" stroke-width="0"/>
+<circle cx="600.0" cy="180.0" r="7" fill="#1D2733" stroke="none" stroke-width="0"/>
+<line x1="470.0" y1="288.0" x2="670.0" y2="288.0" stroke="#1D2733" stroke-width="5" stroke-linecap="round"/>
+<line x1="470.0" y1="278.0" x2="470.0" y2="298.0" stroke="#1D2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="670.0" y1="278.0" x2="670.0" y2="298.0" stroke="#1D2733" stroke-width="2" stroke-linecap="round"/>
+<text x="570.0" y="316.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">width of the shadow</text>
+<text x="570.0" y="340.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6673" text-anchor="middle" font-weight="normal" font-style="normal">Red lines split the sites. Grey lines miss them.</text>
+</svg>

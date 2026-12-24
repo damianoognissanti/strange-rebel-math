@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img" aria-labelledby="t d"><title id="t">Sharing one bit between three sites</title><desc id="d">Three panels on a unit triangle. Two wires cost 2 per bit. Three wires with a trick approach 3/2. Half the perimeter is 3/2.</desc><rect x="1" y="1" width="758" height="328" rx="14" fill="#FCF9F2" stroke="#E4DCCB" stroke-width="1.5"/>
+<text x="130.0" y="42.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">Two wires</text>
+<polygon points="55.0,236.0 205.0,236.0 130.0,106.1" fill="none" stroke="#B9C0C6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
+<line x1="55.0" y1="236.0" x2="130.0" y2="106.1" stroke="#1D2733" stroke-width="7" stroke-linecap="round"/>
+<line x1="130.0" y1="106.1" x2="205.0" y2="236.0" stroke="#1D2733" stroke-width="7" stroke-linecap="round"/>
+<circle cx="55.0" cy="236.0" r="15" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="55.0" y="241.4" font-family="Georgia, 'Times New Roman', serif" font-size="15.75" fill="#FFFFFF" text-anchor="middle" font-weight="normal" font-style="italic">X</text>
+<circle cx="205.0" cy="236.0" r="15" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="205.0" y="241.4" font-family="Georgia, 'Times New Roman', serif" font-size="15.75" fill="#FFFFFF" text-anchor="middle" font-weight="normal" font-style="italic">Y</text>
+<circle cx="130.0" cy="106.1" r="15" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="130.0" y="111.5" font-family="Georgia, 'Times New Roman', serif" font-size="15.75" fill="#FFFFFF" text-anchor="middle" font-weight="normal" font-style="italic">W</text>
+<text x="130.0" y="290.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">2 per bit</text>
+<text x="380.0" y="42.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">Three wires and a trick</text>
+<line x1="305.0" y1="236.0" x2="455.0" y2="236.0" stroke="#0B7A75" stroke-width="7" stroke-linecap="round"/>
+<line x1="455.0" y1="236.0" x2="380.0" y2="106.1" stroke="#0B7A75" stroke-width="7" stroke-linecap="round"/>
+<line x1="380.0" y1="106.1" x2="305.0" y2="236.0" stroke="#0B7A75" stroke-width="7" stroke-linecap="round"/>
+<circle cx="305.0" cy="236.0" r="15" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="305.0" y="241.4" font-family="Georgia, 'Times New Roman', serif" font-size="15.75" fill="#FFFFFF" text-anchor="middle" font-weight="normal" font-style="italic">X</text>
+<circle cx="455.0" cy="236.0" r="15" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="455.0" y="241.4" font-family="Georgia, 'Times New Roman', serif" font-size="15.75" fill="#FFFFFF" text-anchor="middle" font-weight="normal" font-style="italic">Y</text>
+<circle cx="380.0" cy="106.1" r="15" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="380.0" y="111.5" font-family="Georgia, 'Times New Roman', serif" font-size="15.75" fill="#FFFFFF" text-anchor="middle" font-weight="normal" font-style="italic">W</text>
+<text x="380.0" y="290.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#0B7A75" text-anchor="middle" font-weight="bold" font-style="normal">close to 3/2 per bit</text>
+<text x="630.0" y="42.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">The price</text>
+<polygon points="555.0,236.0 705.0,236.0 630.0,106.1" fill="#FBE3D8" stroke="#B9C0C6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="555.0,236.0 630.0,106.1 667.5,171.0" fill="none" stroke="#C8441B" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="555.0" cy="236.0" r="15" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="555.0" y="241.4" font-family="Georgia, 'Times New Roman', serif" font-size="15.75" fill="#FFFFFF" text-anchor="middle" font-weight="normal" font-style="italic">X</text>
+<circle cx="705.0" cy="236.0" r="15" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="705.0" y="241.4" font-family="Georgia, 'Times New Roman', serif" font-size="15.75" fill="#FFFFFF" text-anchor="middle" font-weight="normal" font-style="italic">Y</text>
+<circle cx="630.0" cy="106.1" r="15" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="630.0" y="111.5" font-family="Georgia, 'Times New Roman', serif" font-size="15.75" fill="#FFFFFF" text-anchor="middle" font-weight="normal" font-style="italic">W</text>
+<text x="630.0" y="290.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#C8441B" text-anchor="middle" font-weight="bold" font-style="normal">half the perimeter = 3/2</text>
+<line x1="255.0" y1="30.0" x2="255.0" y2="300.0" stroke="#E4DCCB" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="505.0" y1="30.0" x2="505.0" y2="300.0" stroke="#E4DCCB" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
