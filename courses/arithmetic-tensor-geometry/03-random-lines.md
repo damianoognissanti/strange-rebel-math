@@ -19,13 +19,10 @@ Three facts are all we need.
 A **network** is a collection of wires. Suppose that a product $`Y`$ of shared indices is made locally from a network. Fact 3 says that the cut rank of $`Y`$ is at most the cut rank of the network. Take logarithms and use facts 1 and 2:
 
 ```math
-\sum_{\substack{\text{shared indices}\\\text{that the line separates}}}\!\!\!\log_2 d
-\;\;\le\;\;
-\sum_{\substack{\text{wires}\\\text{that the line crosses}}}\!\!\!\log_2 d .
-\tag{1}
+\sum_{\text{shared indices}}\log_2 d\;\;\le\;\;\sum_{\text{wires}}\log_2 d .
 ```
 
-In words: **every line must be crossed by enough wire.**
+On the left we add over the shared indices that the line separates. On the right we add over the wires that the line crosses. We call this the **crossing inequality**. In words: **every line must be crossed by enough wire.**
 
 ## All cuts at once
 
@@ -63,7 +60,7 @@ Finally, a line separates the sites in $`I`$ exactly when it cuts through the re
 > w(Y)\;\le\;\text{the sum of length}\times\text{bits over all the wires in the network}.
 > ```
 
-*Proof.* Inequality (1) holds for every line that misses the sites. Integrate both sides over all lines. On the left, each shared index contributes $`\log_2 d`$ times the size of the set of lines that separate it, which is $`\Delta(I)\log_2 d`$. The sum is $`w(Y)`$. On the right, each wire contributes $`\log_2 d`$ times its length. ∎
+*Proof.* The crossing inequality holds for every line that misses the sites. Integrate both sides over all lines. On the left, each shared index contributes $`\log_2 d`$ times the size of the set of lines that separate it, which is $`\Delta(I)\log_2 d`$. The sum is $`w(Y)`$. On the right, each wire contributes $`\log_2 d`$ times its length. ∎
 
 Together with lesson 2 this settles the question. For three sites, the price of a shared bit is half the perimeter. You can get as close to it as you like, and you can't get below it.
 
@@ -119,7 +116,7 @@ The wire costs $`2\times10=20`$. The triangle has perimeter 6, so the shared ind
 
 <details><summary>Solution</summary>
 
-Yes. Let the line divide all the sites into two groups, relay stations included. The three facts still hold. In the finished tensor a relay station holds only a single number, which doesn't affect the rank. So inequality (1) holds for every line, and the rest of the proof is the same.
+Yes. Let the line divide all the sites into two groups, relay stations included. The three facts still hold. In the finished tensor a relay station holds only a single number, which doesn't affect the rank. So the crossing inequality holds for every line, and the rest of the proof is the same.
 
 </details>
 

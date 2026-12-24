@@ -8,7 +8,7 @@ Why is it called *arithmetic* tensor geometry? So far we have seen tensors and g
 
 ## Numbers with two values
 
-Look at all numbers of the form $`x=a+b\sqrt2`$, where $`a`$ and $`b`$ are whole numbers. They can be added and multiplied, and the result has the same form. We write $`\mathbb Z[\sqrt2]`$ for the set of them.
+Look at all numbers of the form $`x=a+b\sqrt2`$, where $`a`$ and $`b`$ are whole numbers. They can be added and multiplied, and the result has the same form. We write $`ℤ[\sqrt2]`$ for the set of them.
 
 The only thing we use about $`\sqrt2`$ when we calculate is that its square is 2. But $`-\sqrt2`$ has that property too. So every $`x`$ really has *two* values, and one is as good as the other:
 
@@ -20,7 +20,7 @@ Number theorists say that we look at $`x`$ at two **places**. Any calculation wi
 
 The two values can be very different. Take $`u=3-2\sqrt2`$. At place 1 it is $`0.17\ldots`$, and at place 2 it is $`5.83\ldots`$
 
-> **The product rule (Proved here).** If $`x\ne0`$ is in $`\mathbb Z[\sqrt2]`$, then $`|x_1|\cdot|x_2|\ge1`$.
+> **The product rule (Proved here).** If $`x\ne0`$ is in $`ℤ[\sqrt2]`$, then $`|x_1|\cdot|x_2|\ge1`$.
 
 *Proof.* $`x_1x_2=(a+b\sqrt2)(a-b\sqrt2)=a^2-2b^2`$ is a whole number, called the *norm* of $`x`$. It is not zero, because $`\sqrt2`$ is irrational. ∎
 
@@ -38,9 +38,9 @@ T=\begin{pmatrix}1&u\\0&1\end{pmatrix},\qquad u=3-2\sqrt2 .
 
 At place 1, $`T`$ is almost the identity. At place 2 it crushes the square into something that is almost a line, so there it is close to a matrix of rank 1. If we replace $`u`$ by a higher power of $`\sqrt2-1`$, both effects become stronger.
 
-The *exact* rank is the same at both places. A determinant in $`\mathbb Z[\sqrt2]`$ is zero at one place exactly when it is zero at the other. The interesting question is about approximations. **If a matrix looks expensive at one place, how close can it come to being cheap at the other?**
+The *exact* rank is the same at both places. A determinant in $`ℤ[\sqrt2]`$ is zero at one place exactly when it is zero at the other. The interesting question is about approximations. **If a matrix looks expensive at one place, how close can it come to being cheap at the other?**
 
-> **Theorem 6.1 (Proved here. Written for this course, not taken from the paper).** Let $`T`$ be an $`r\times r`$ matrix with entries in $`\mathbb Z[\sqrt2]`$, and let $`T_1`$ and $`T_2`$ be its values at the two places. Suppose that
+> **Theorem 6.1 (Proved here. Written for this course, not taken from the paper).** Let $`T`$ be an $`r\times r`$ matrix with entries in $`ℤ[\sqrt2]`$, and let $`T_1`$ and $`T_2`$ be its values at the two places. Suppose that
 >
 > - at place 1, $`T_1`$ is close to the identity: $`\|T_1-I_r\|\le\varepsilon\sqrt r`$ with $`\varepsilon<1`$,
 > - at place 2, $`T_2=A+E`$, where $`A`$ has rank $`R`$, every row of $`A`$ has length at most $`2^m`$, and every row of $`E`$ has length at most $`2^{-Q}`$, with $`m,Q\ge0`$ and $`m+Q>0`$.
@@ -53,7 +53,7 @@ The *exact* rank is the same at both places. A determinant in $`\mathbb Z[\sqrt2
 
 Compare this with Theorem 4.1. The accuracy $`Q`$ at the other place plays the part that divisibility $`q`$ played there, and the size $`m`$ plays the part of the binary places $`b`$. When $`Q`$ is much larger than $`m`$, the rank $`R`$ must be close to $`r`$. *A matrix that is expensive at one place can't be too close to a cheap one at the other.*
 
-*Proof.* We follow lesson 4. Let $`s`$ be the rank of $`T_1`$. Just as in step 1 there, $`s\ge(1-\varepsilon^2)r`$. If $`R\ge s`$ we are done. Otherwise, choose an $`s\times s`$ submatrix of $`T`$ whose determinant $`D`$ is not zero at place 1. Since $`D`$ is a nonzero number in $`\mathbb Z[\sqrt2]`$, the product rule gives
+*Proof.* We follow lesson 4. Let $`s`$ be the rank of $`T_1`$. Just as in step 1 there, $`s\ge(1-\varepsilon^2)r`$. If $`R\ge s`$ we are done. Otherwise, choose an $`s\times s`$ submatrix of $`T`$ whose determinant $`D`$ is not zero at place 1. Since $`D`$ is a nonzero number in $`ℤ[\sqrt2]`$, the product rule gives
 
 ```math
 |D_1|\cdot|D_2|\ge1 .
@@ -95,7 +95,7 @@ x_1+x_2=(a+b\sqrt2)+(a-b\sqrt2)=2a
 
 is always a whole number. It is called the **trace** of $`x`$.
 
-Let $`T`$ now be a *tensor* with entries in $`\mathbb Z[\sqrt2]`$, and suppose that $`T_1`$ is very close to an expensive tensor $`Y`$, for example an index shared by three sites. Pick a multiplier $`\xi=2^q\eta`$ with $`\eta`$ in $`\mathbb Z[\sqrt2]`$, chosen so that $`\xi_1`$ is very close to 1. (There is such a multiplier, because the numbers $`a+b\sqrt2`$ lie arbitrarily close to every point on the number line.) Multiply every entry of $`T`$ by $`\xi`$ and take traces:
+Let $`T`$ now be a *tensor* with entries in $`ℤ[\sqrt2]`$, and suppose that $`T_1`$ is very close to an expensive tensor $`Y`$, for example an index shared by three sites. Pick a multiplier $`\xi=2^q\eta`$ with $`\eta`$ in $`ℤ[\sqrt2]`$, chosen so that $`\xi_1`$ is very close to 1. (There is such a multiplier, because the numbers $`a+b\sqrt2`$ lie arbitrarily close to every point on the number line.) Multiply every entry of $`T`$ by $`\xi`$ and take traces:
 
 ```math
 G=\xi_1T_1+\xi_2T_2 .
@@ -104,8 +104,10 @@ G=\xi_1T_1+\xi_2T_2 .
 Every entry of $`G`$ is $`2^q`$ times a whole number. Now solve for the first term, and remember that $`\xi_1T_1\approx Y`$:
 
 ```math
-Y\;\approx\;\underbrace{-\,\xi_2T_2}_{\text{cheap, if }T_2\text{ is cheap}}\;+\underbrace{G}_{\text{divisible by }2^q}+\;\text{a small error}.
+Y\;\approx\;-\xi_2T_2+G+\text{a small error}.
 ```
+
+The first term is cheap if $`T_2`$ is cheap. The second is divisible by $`2^q`$.
 
 There they are. The divisible error comes from the trace, and the small error from the approximations. **Both errors from lesson 4 appear at the same time, because of arithmetic.** If $`T`$ were cheap at place 2, then $`Y`$ would be a cheap tensor plus the two kinds of error, and Theorem 5.3 says that this is impossible for an expensive $`Y`$.
 
@@ -129,7 +131,7 @@ $`(\sqrt2-1)^3=(3-2\sqrt2)(\sqrt2-1)=-7+5\sqrt2`$, and $`49-50=-1`$.
 
 </details>
 
-**2.** Is there a nonzero $`x`$ in $`\mathbb Z[\sqrt2]`$ with $`|x_1|<\tfrac1{10}`$ and $`|x_2|<10`$?
+**2.** Is there a nonzero $`x`$ in $`ℤ[\sqrt2]`$ with $`|x_1|<\tfrac1{10}`$ and $`|x_2|<10`$?
 
 <details><summary>Solution</summary>
 
@@ -169,7 +171,7 @@ The trace is $`2\cdot(-24)=-48`$, which is divisible by 2.
 
 </details>
 
-**6.** Let $`T`$ be a $`2\times2`$ matrix over $`\mathbb Z[\sqrt2]`$ with $`T_1=I_2`$ exactly. What is $`T_2`$?
+**6.** Let $`T`$ be a $`2\times2`$ matrix over $`ℤ[\sqrt2]`$ with $`T_1=I_2`$ exactly. What is $`T_2`$?
 
 <details><summary>Solution</summary>
 

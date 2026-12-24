@@ -32,11 +32,11 @@ A\,M\,B^{T}.
 
 We say that the new matrix is **made locally** from $`M`$. This is the only kind of operation we allow for free.
 
-> **Theorem 1.1 (Proved here).** A matrix $`M`$ can be made locally from a wire of size $`r`$ exactly when $`\operatorname{rank} M\le r`$.
+> **Theorem 1.1 (Proved here).** A matrix $`M`$ can be made locally from a wire of size $`r`$ exactly when $`\mathrm{rank}\,M\le r`$.
 
-*Proof.* Suppose that $`\operatorname{rank} M\le r`$. Let $`A`$ be a matrix with $`r`$ columns that span the column space of $`M`$. (If the rank is smaller than $`r`$, fill up with columns of zeros.) Every column of $`M`$ is a combination of the columns of $`A`$. If we collect the coefficients in $`B^T`$, we get $`M=AB^T=A\,I_r\,B^T`$. That is a wire of size $`r`$, changed locally.
+*Proof.* Suppose that $`\mathrm{rank}\,M\le r`$. Let $`A`$ be a matrix with $`r`$ columns that span the column space of $`M`$. (If the rank is smaller than $`r`$, fill up with columns of zeros.) Every column of $`M`$ is a combination of the columns of $`A`$. If we collect the coefficients in $`B^T`$, we get $`M=AB^T=A\,I_r\,B^T`$. That is a wire of size $`r`$, changed locally.
 
-In the other direction, a product of matrices never has larger rank than any of its factors. So $`\operatorname{rank}(A\,I_r\,B^T)\le r`$. ∎
+In the other direction, a product of matrices never has larger rank than any of its factors. So $`\mathrm{rank}(A\,I_r\,B^T)\le r`$. ∎
 
 So between two sites, the number of bits you need is the logarithm of the rank. Remember this. The rest of the course asks what takes the place of rank when there are more than two sites.
 

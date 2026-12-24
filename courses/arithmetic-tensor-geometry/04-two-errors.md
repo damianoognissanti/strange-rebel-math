@@ -42,7 +42,7 @@ So we have to count the binary places too. Let $`b`$ be the number of binary pla
 > **Theorem 4.1 (Proved here. Theorem 2.1 in the paper).** Suppose that $`I_r=Z+G+L`$, where every entry of $`Z`$ is a multiple of $`2^{-b}`$, every entry of $`G`$ is a multiple of $`2^q`$, and $`\|L\|\le\varepsilon\sqrt r`$ with $`\varepsilon<1`$. Then
 >
 > ```math
-> \operatorname{rank}Z\;\ge\;(1-\varepsilon^2)\,r\cdot\frac{q-\lambda}{q+b},
+> \mathrm{rank}\,Z\;\ge\;(1-\varepsilon^2)\,r\cdot\frac{q-\lambda}{q+b},
 > \qquad\text{where }\lambda=\log_2\!\Bigl(1+\frac{\varepsilon}{\sqrt{1-\varepsilon^2}}\Bigr).
 > ```
 
@@ -60,7 +60,7 @@ The idea fits in one sentence: *a nonzero whole number that is divisible by a la
 s\ge(1-\varepsilon^2)\,r .
 ```
 
-**Step 2. A certain determinant is not too small.** Let $`R=\operatorname{rank}Z`$. If $`R\ge s`$ we are done, because the fraction in the theorem is at most 1. So let $`R<s`$. Since $`B`$ has rank $`s`$, it has an $`s\times s`$ submatrix with determinant $`D\ne0`$.
+**Step 2. A certain determinant is not too small.** Let $`R=\mathrm{rank}\,Z`$. If $`R\ge s`$ we are done, because the fraction in the theorem is at most 1. So let $`R<s`$. Since $`B`$ has rank $`s`$, it has an $`s\times s`$ submatrix with determinant $`D\ne0`$.
 
 Every row of the submatrix is a row from $`Z`$ plus a row from $`G`$. A determinant is linear in each row, so we can expand $`D`$ into $`2^s`$ determinants, where each row comes either from $`Z`$ or from $`G`$. If more than $`R`$ rows come from $`Z`$, those rows are linearly dependent and the term is 0. If $`j\le R`$ rows come from $`Z`$, we can factor $`2^{-b}`$ out of each of them and $`2^q`$ out of each of the other $`s-j`$ rows. What is left is a whole number. So the term is a whole multiple of
 
@@ -131,7 +131,7 @@ The determinant of the first matrix is $`5\cdot1-2\cdot2.5=0`$.
 
 <details><summary>Solution</summary>
 
-With $`\varepsilon=0`$ we have $`\lambda=0`$, and the theorem says that $`\operatorname{rank}Z\ge r`$. Directly: the determinant of $`Z`$ has the same parity as the determinant of $`I_r`$, which is 1. So $`\det Z`$ is odd, and in particular not zero.
+With $`\varepsilon=0`$ we have $`\lambda=0`$, and the theorem says that $`\mathrm{rank}\,Z\ge r`$. Directly: the determinant of $`Z`$ has the same parity as the determinant of $`I_r`$, which is 1. So $`\det Z`$ is odd, and in particular not zero.
 
 </details>
 
@@ -139,7 +139,7 @@ With $`\varepsilon=0`$ we have $`\lambda=0`$, and the theorem says that $`\opera
 
 <details><summary>Solution</summary>
 
-When $`q\to\infty`$, the fraction tends to 1, and we get $`\operatorname{rank}Z\ge(1-\varepsilon^2)r`$.
+When $`q\to\infty`$, the fraction tends to 1, and we get $`\mathrm{rank}\,Z\ge(1-\varepsilon^2)r`$.
 
 Let $`Z`$ be the identity matrix with $`r-s`$ of the ones replaced by 0. Then $`\|L\|^2=r-s`$, so $`\varepsilon^2=(r-s)/r`$ and $`(1-\varepsilon^2)r=s`$. That is exactly the rank of $`Z`$.
 
