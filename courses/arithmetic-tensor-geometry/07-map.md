@@ -95,6 +95,7 @@ Put the friends who share a secret in different places on a map, and draw a line
 
 ## Where to go from here
 
+- Want to see how the theory is used for the Riemann hypothesis? Take the next course, [*Why can't there be too many primes?*](../riemann-hypothesis/README.md)
 - Want to see the whole theory at a slower pace? Try the free book [*Arithmetic Tensor Geometry Done Right*](https://perelmanai.github.io/atg/).
 - Want to read the original? Section 1 and Section 2 of [the paper](https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026) should now be within reach.
 - Did you find a mistake, or a step that you couldn't follow? [Tell us.](../../CONTRIBUTING.md)

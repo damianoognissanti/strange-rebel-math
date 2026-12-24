@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" aria-labelledby="t d"><title id="t">Together or apart</title><desc id="d">Left: the labels w and z sit together at one point, opposite the row index i. One local map can add w + z. Right: w and z sit at two different points. Each local map sees only one of them.</desc><rect x="1" y="1" width="758" height="298" rx="14" fill="#FCF9F2" stroke="#E4DCCB" stroke-width="1.5"/>
+<text x="190.0" y="42.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">w and z at one point</text>
+<text x="570.0" y="42.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1D2733" text-anchor="middle" font-weight="bold" font-style="normal">w and z at two points</text>
+<line x1="380.0" y1="26.0" x2="380.0" y2="278.0" stroke="#E4DCCB" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="95.0" y1="140.0" x2="285.0" y2="140.0" stroke="#0B7A75" stroke-width="6" stroke-linecap="round"/>
+<circle cx="95.0" cy="140.0" r="17" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="95.0" y="146.1" font-family="Georgia, 'Times New Roman', serif" font-size="17.85" fill="#FFFFFF" text-anchor="middle" font-weight="normal" font-style="italic">i</text>
+<circle cx="285.0" cy="140.0" r="25" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="285.0" y="146.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="normal" font-style="italic">w, z</text>
+<text x="190.0" y="212.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#1D2733" text-anchor="middle" font-weight="normal" font-style="normal">One local map can turn the label</text>
+<text x="190.0" y="233.0" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" fill="#1D2733" text-anchor="middle" font-style="italic" font-weight="normal">(w, z) into (w, z, w + z).</text>
+<text x="190.0" y="260.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#0B7A75" text-anchor="middle" font-weight="bold" font-style="normal">Appending y = w + z is free.</text>
+<line x1="465.0" y1="170.0" x2="570.0" y2="80.0" stroke="#0B7A75" stroke-width="6" stroke-linecap="round"/>
+<line x1="465.0" y1="170.0" x2="675.0" y2="170.0" stroke="#0B7A75" stroke-width="6" stroke-linecap="round"/>
+<line x1="570.0" y1="80.0" x2="675.0" y2="170.0" stroke="#B9C0C6" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 6"/>
+<circle cx="465.0" cy="170.0" r="17" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="465.0" y="176.1" font-family="Georgia, 'Times New Roman', serif" font-size="17.85" fill="#FFFFFF" text-anchor="middle" font-weight="normal" font-style="italic">i</text>
+<circle cx="570.0" cy="80.0" r="17" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="570.0" y="86.1" font-family="Georgia, 'Times New Roman', serif" font-size="17.85" fill="#FFFFFF" text-anchor="middle" font-weight="normal" font-style="italic">w</text>
+<circle cx="675.0" cy="170.0" r="17" fill="#1D2733" stroke="none" stroke-width="0"/>
+<text x="675.0" y="176.1" font-family="Georgia, 'Times New Roman', serif" font-size="17.85" fill="#FFFFFF" text-anchor="middle" font-weight="normal" font-style="italic">z</text>
+<text x="570.0" y="233.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#1D2733" text-anchor="middle" font-weight="normal" font-style="normal">Each local map sees only w or only z.</text>
+<text x="570.0" y="260.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#C8441B" text-anchor="middle" font-weight="bold" font-style="normal">Appending w + z has a price.</text>
+</svg>

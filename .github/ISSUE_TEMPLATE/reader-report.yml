@@ -15,6 +15,7 @@ body:
       label: Which course did you read?
       options:
         - "What does it cost to share a bit? (arithmetic tensor geometry)"
+        - "Why can't there be too many primes? (the Riemann hypothesis)"
     validations:
       required: true
 

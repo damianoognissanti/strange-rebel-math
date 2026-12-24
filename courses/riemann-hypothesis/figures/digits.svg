@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img" aria-labelledby="t d"><title id="t">Splitting a digit</title><desc id="d">Three rows of boxes. y consists of the digit v followed by u, the last m digits. w has the digit v minus b to the power m followed by u. z has b to the power m followed by zeros. y equals w plus z.</desc><rect x="1" y="1" width="758" height="338" rx="14" fill="#FCF9F2" stroke="#E4DCCB" stroke-width="1.5"/>
+<text x="30.0" y="40.0" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#1D2733" text-anchor="start" font-weight="bold" font-style="italic">y = w + z</text>
+<text x="84.0" y="122.0" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#1D2733" text-anchor="end" font-weight="normal" font-style="italic">y</text>
+<rect x="110.0" y="95.0" width="92.0" height="40.0" rx="4" fill="#F6E9CC" stroke="#1D2733" stroke-width="1.5"/>
+<rect x="202.0" y="95.0" width="300.0" height="40.0" rx="4" fill="#FFFFFF" stroke="#1D2733" stroke-width="1.5"/>
+<text x="156.0" y="121.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1D2733" text-anchor="middle" font-style="italic" font-weight="normal">v</text>
+<text x="352.0" y="121.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#1D2733" text-anchor="middle" font-style="normal" font-weight="normal">u, the last m digits</text>
+<text x="84.0" y="202.0" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#1D2733" text-anchor="end" font-weight="normal" font-style="italic">w</text>
+<rect x="110.0" y="175.0" width="92.0" height="40.0" rx="4" fill="#D9EDEA" stroke="#1D2733" stroke-width="1.5"/>
+<rect x="202.0" y="175.0" width="300.0" height="40.0" rx="4" fill="#FFFFFF" stroke="#1D2733" stroke-width="1.5"/>
+<text x="156.0" y="201.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1D2733" text-anchor="middle" font-style="italic" font-weight="normal">v − b<tspan dy="-5.8" font-size="11.2">m</tspan><tspan dy="5.8">​</tspan></text>
+<text x="352.0" y="201.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#1D2733" text-anchor="middle" font-style="normal" font-weight="normal">u</text>
+<text x="84.0" y="282.0" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#1D2733" text-anchor="end" font-weight="normal" font-style="italic">z</text>
+<rect x="110.0" y="255.0" width="92.0" height="40.0" rx="4" fill="#FBE3D8" stroke="#1D2733" stroke-width="1.5"/>
+<rect x="202.0" y="255.0" width="300.0" height="40.0" rx="4" fill="#FFFFFF" stroke="#1D2733" stroke-width="1.5"/>
+<text x="156.0" y="281.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1D2733" text-anchor="middle" font-style="italic" font-weight="normal">b<tspan dy="-5.8" font-size="11.2">m</tspan><tspan dy="5.8">​</tspan></text>
+<text x="352.0" y="281.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#B9C0C6" text-anchor="middle" font-style="normal" font-weight="normal">0 0 0 … 0</text>
+<text x="156.0" y="86.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#5B6673" text-anchor="middle" font-style="normal" font-weight="normal">digit m</text>
+<text x="352.0" y="86.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#5B6673" text-anchor="middle" font-style="normal" font-weight="normal">digits 0 to m − 1</text>
+<text x="528.0" y="120.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1D2733" text-anchor="start" font-style="italic" font-weight="normal">y = u + q<tspan dy="-5.4" font-size="10.5">m</tspan><tspan dy="5.4">​</tspan>v</text>
+<text x="528.0" y="190.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#1D2733" text-anchor="start" font-style="normal" font-weight="normal">Modulo q<tspan dy="-5.2" font-size="10.1">m+1</tspan><tspan dy="5.2">​</tspan>, w shows u and</text>
+<text x="528.0" y="210.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#1D2733" text-anchor="start" font-style="normal" font-weight="normal">c = v − b, but v can still be</text>
+<text x="528.0" y="230.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#1D2733" text-anchor="start" font-style="normal" font-weight="normal">any digit.</text>
+<text x="528.0" y="272.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1D2733" text-anchor="start" font-style="italic" font-weight="normal">z = q<tspan dy="-5.4" font-size="10.5">m</tspan><tspan dy="5.4">​</tspan>b<tspan dy="-5.4" font-size="10.5">m</tspan><tspan dy="5.4">​</tspan> = (qb)<tspan dy="-5.4" font-size="10.5">m</tspan><tspan dy="5.4">​</tspan>,</text>
+<text x="528.0" y="292.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#1D2733" text-anchor="start" font-style="normal" font-weight="normal">an m-th power.</text>
+</svg>

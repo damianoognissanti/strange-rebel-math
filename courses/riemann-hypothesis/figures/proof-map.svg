@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" role="img" aria-labelledby="t d"><title id="t">The map of the proof</title><desc id="d">Six boxes and a conclusion. A zero off the line leads to too many primes, counted m times, and then to the arithmetic bound. Pieces moved by powers of q lead to extra digits that stay independent, and then to the geometric construction. Both bounds apply to the same tensor, and as A grows they contradict each other.</desc><rect x="1" y="1" width="758" height="538" rx="14" fill="#FCF9F2" stroke="#E4DCCB" stroke-width="1.5"/>
+<rect x="25.0" y="30.0" width="330.0" height="66.0" rx="9" fill="#FBE3D8" stroke="#C8441B" stroke-width="2"/>
+<text x="190.0" y="59.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#1D2733" text-anchor="middle" font-style="normal" font-weight="bold">A zero off the line</text>
+<text x="190.0" y="79.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5B6673" text-anchor="middle" font-style="normal" font-weight="normal">if the hypothesis fails</text>
+<rect x="405.0" y="30.0" width="330.0" height="66.0" rx="9" fill="#FFFFFF" stroke="#1D2733" stroke-width="2"/>
+<text x="570.0" y="59.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#1D2733" text-anchor="middle" font-style="normal" font-weight="bold">Pieces moved by powers of q</text>
+<text x="570.0" y="79.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5B6673" text-anchor="middle" font-style="normal" font-weight="normal">lesson 4</text>
+<rect x="25.0" y="150.0" width="330.0" height="66.0" rx="9" fill="#FFFFFF" stroke="#1D2733" stroke-width="2"/>
+<text x="190.0" y="179.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#1D2733" text-anchor="middle" font-style="normal" font-weight="bold">Too many primes, counted m times</text>
+<text x="190.0" y="199.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5B6673" text-anchor="middle" font-style="normal" font-weight="normal">lessons 4 and 5</text>
+<rect x="405.0" y="150.0" width="330.0" height="66.0" rx="9" fill="#FFFFFF" stroke="#1D2733" stroke-width="2"/>
+<text x="570.0" y="179.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#1D2733" text-anchor="middle" font-style="normal" font-weight="bold">Extra digits that stay independent</text>
+<text x="570.0" y="199.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5B6673" text-anchor="middle" font-style="normal" font-weight="normal">lesson 5</text>
+<rect x="25.0" y="270.0" width="330.0" height="66.0" rx="9" fill="#D9EDEA" stroke="#0B7A75" stroke-width="2"/>
+<text x="190.0" y="299.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#1D2733" text-anchor="middle" font-style="normal" font-weight="bold">Arithmetic bound</text>
+<text x="190.0" y="319.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5B6673" text-anchor="middle" font-style="normal" font-weight="normal">e(T) ≤ o(1) for every admissible T</text>
+<rect x="405.0" y="270.0" width="330.0" height="66.0" rx="9" fill="#F6E9CC" stroke="#9A6410" stroke-width="2"/>
+<text x="570.0" y="299.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#1D2733" text-anchor="middle" font-style="normal" font-weight="bold">Geometric construction</text>
+<text x="570.0" y="319.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5B6673" text-anchor="middle" font-style="normal" font-weight="normal">e(T) ≥ cA − o(A) for one admissible T</text>
+<text x="190.0" y="360.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5B6673" text-anchor="middle" font-weight="normal" font-style="normal">uses the product formula for tensors</text>
+<text x="570.0" y="360.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5B6673" text-anchor="middle" font-weight="normal" font-style="normal">uses arithmetic tensor geometry</text>
+<rect x="100.0" y="420.0" width="560.0" height="74.0" rx="9" fill="#FFFFFF" stroke="#1D2733" stroke-width="2"/>
+<text x="380.0" y="453.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#1D2733" text-anchor="middle" font-style="normal" font-weight="bold">The same T, and A → ∞</text>
+<text x="380.0" y="473.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5B6673" text-anchor="middle" font-style="normal" font-weight="normal">a contradiction, so every zero lies on the line</text>
+<line x1="355.0" y1="63.0" x2="396.8" y2="63.0" stroke="#5B6673" stroke-width="2" stroke-linecap="round"/>
+<polygon points="404.0,63.0 395.9,59.1 395.9,66.9" fill="#5B6673" stroke="#5B6673" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="190.0" y1="96.0" x2="190.0" y2="141.8" stroke="#5B6673" stroke-width="2" stroke-linecap="round"/>
+<polygon points="190.0,149.0 193.9,140.9 186.1,140.9" fill="#5B6673" stroke="#5B6673" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="570.0" y1="96.0" x2="570.0" y2="141.8" stroke="#5B6673" stroke-width="2" stroke-linecap="round"/>
+<polygon points="570.0,149.0 573.9,140.9 566.1,140.9" fill="#5B6673" stroke="#5B6673" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="190.0" y1="216.0" x2="190.0" y2="261.8" stroke="#5B6673" stroke-width="2" stroke-linecap="round"/>
+<polygon points="190.0,269.0 193.9,260.9 186.1,260.9" fill="#5B6673" stroke="#5B6673" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="570.0" y1="216.0" x2="570.0" y2="261.8" stroke="#5B6673" stroke-width="2" stroke-linecap="round"/>
+<polygon points="570.0,269.0 573.9,260.9 566.1,260.9" fill="#5B6673" stroke="#5B6673" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="190.0" y1="372.0" x2="293.4" y2="416.2" stroke="#5B6673" stroke-width="2" stroke-linecap="round"/>
+<polygon points="300.0,419.0 294.1,412.2 291.0,419.4" fill="#5B6673" stroke="#5B6673" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="570.0" y1="372.0" x2="466.6" y2="416.2" stroke="#5B6673" stroke-width="2" stroke-linecap="round"/>
+<polygon points="460.0,419.0 469.0,419.4 465.9,412.2" fill="#5B6673" stroke="#5B6673" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
